@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/hexaqchq/public_html/ruffinos/
+    - /bin/rsync -av --delete --exclude='.git' --exclude='.env' --exclude='storage/' --exclude='vendor/' ./ $DEPLOYPATH
